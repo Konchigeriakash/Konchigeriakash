@@ -137,10 +137,10 @@
     font-family="'Segoe UI', 'Inter', 'SF Pro Display', system-ui, sans-serif"
     font-size="18"
     font-weight="400"
-    letter-spacing="3"
+    letter-spacing="2"
     fill="url(#cyanGrad)"
     opacity="0.9"
-  >FULL STACK DEVELOPER</text>
+  >FULL-STACK &amp; BACKEND ENGINEERING</text>
 
   <!-- Thin separator line under subtitle -->
   <line x1="360" y1="183" x2="540" y2="183" stroke="#38BDF8" stroke-width="0.6" opacity="0.4"/>
@@ -150,7 +150,7 @@
   <!-- Online dot -->
   <circle cx="393" cy="232" r="4" fill="#22D3EE" opacity="0.9"/>
   <circle cx="393" cy="232" r="6" fill="#22D3EE" opacity="0.2"/>
-  <text x="405" y="237" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="12" font-weight="500" fill="#94A3B8" letter-spacing="0.5">Open to Collaborate</text>
+  <text x="405" y="237" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="12" font-weight="500" fill="#94A3B8" letter-spacing="0.5">Open to Internships</text>
 
   <!-- Border glow -->
   <rect width="900" height="300" rx="16" ry="16" fill="none" stroke="url(#cyanGrad)" stroke-width="1" opacity="0.2"/>
