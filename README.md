@@ -8,7 +8,7 @@
 
 </div>
 
-I’m an Information Science & Engineering student in India, building full-stack applications, reliable backend services and data-driven prototypes. I’m looking for internships where I can contribute to real engineering work.
+I’m an Information Science & Engineering student in India, building full-stack applications, reliable backend services, real-time collaboration and data-driven optimization. I’m looking for internships where I can contribute to real engineering work.
 
 ## ◈ Selected work
 
@@ -19,9 +19,10 @@ I’m an Information Science & Engineering student in India, building full-stack
 </td>
 <td valign="top">
 <h3>PSK · Cold-pressed oil storefront</h3>
-<p>A live small-business e-commerce platform with ordering, inventory management, role-based administration and WhatsApp delivery coordination.</p>
-<code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code>
-<p><a href="https://psk-three.vercel.app/"><b>Live site ↗</b></a> · <a href="https://github.com/Konchigeriakash/PSK">Repository</a> · <a href="https://github.com/Konchigeriakash/PSK/pull/9">Engineering upgrade</a></p>
+<p>A live storefront for a small business. The completed portfolio upgrade adds transaction-safe checkout, idempotency, session revocation and inventory history.</p>
+<code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Flyway</code>
+<p><b>6.5× faster</b> dashboard aggregation in a 20,000-order synthetic benchmark.</p>
+<p><a href="https://psk-three.vercel.app/"><b>Live site ↗</b></a> · <a href="https://github.com/Konchigeriakash/PSK">Repository</a> · <a href="https://github.com/Konchigeriakash/PSK/pull/9">Portfolio upgrade (local demo)</a></p>
 </td>
 </tr>
 <tr>
@@ -30,20 +31,22 @@ I’m an Information Science & Engineering student in India, building full-stack
 </td>
 <td valign="top">
 <h3>Tandem · Collaborative workspace</h3>
-<p>Real-time Kanban boards with workspace permissions, version-based conflict handling, notifications and concurrent editing.</p>
+<p>Real-time Kanban with multi-tenant permissions, version conflicts, authorized WebSocket events, notifications and concurrency-safe attachments.</p>
 <code>TypeScript</code> <code>React</code> <code>MongoDB</code> <code>Socket.IO</code>
+<p><b>7.9× faster</b> indexed pagination on 20,000 synthetic tasks.</p>
 <p><a href="https://github.com/Konchigeriakash/Tandem"><b>Repository ↗</b></a> · <a href="https://github.com/Konchigeriakash/Tandem/blob/main/docs/DESIGN_DECISIONS.md">Architecture</a> · <a href="https://github.com/Konchigeriakash/Tandem/blob/main/docs/PERFORMANCE.md">Benchmark</a></p>
 </td>
 </tr>
 <tr>
 <td width="40%" valign="middle">
-<a href="https://github.com/Konchigeriakash/Cocytus"><img width="100%" src="https://raw.githubusercontent.com/Konchigeriakash/Cocytus/main/assets/hero-banner.svg" alt="Cocytus clinical procurement optimization" /></a>
+<a href="https://github.com/Konchigeriakash/Cocytus"><img width="100%" src="https://raw.githubusercontent.com/Konchigeriakash/Cocytus/main/docs/images/demo.jpg" alt="Cocytus clinical procurement optimization" /></a>
 </td>
 <td valign="top">
 <h3>Cocytus · Clinical supply optimization</h3>
-<p>Procurement prototype combining expiry-aware forecasting, constrained vendor allocation and human approval of simulated purchase orders.</p>
-<code>Python</code> <code>FastAPI</code> <code>SQL</code> <code>Optimization</code>
-<p><a href="https://github.com/Konchigeriakash/Cocytus"><b>Repository ↗</b></a> · <a href="https://github.com/Konchigeriakash/Cocytus/tree/main/walkthrough">Walkthrough</a></p>
+<p>Clinical procurement optimization with expiry-aware forecasting, five-stage MILP, atomic budget reservations, async jobs, a content-addressed cache and an optional audited what-if copilot.</p>
+<code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>SciPy</code>
+<p><b>79 tests</b> · <b>22/22</b> offline copilot cases · <b>7.2× faster</b> repeated scenarios in CI.</p>
+<p><a href="https://github.com/Konchigeriakash/Cocytus"><b>Repository ↗</b></a> · <a href="https://github.com/Konchigeriakash/Cocytus/tree/main/walkthrough">Walkthrough</a> · <a href="https://github.com/Konchigeriakash/Cocytus/blob/main/docs/PERFORMANCE.md">Benchmark</a></p>
 </td>
 </tr>
 </table>
@@ -80,7 +83,7 @@ I’m an Information Science & Engineering student in India, building full-stack
 
 <div align="center">
 
-**Interested in backend, full-stack and software engineering internships.**
+**Open to backend, full-stack, software engineering and data-oriented internships.**
 
 [LinkedIn](https://www.linkedin.com/in/konchigeriakash) · [Email](mailto:konchigeriakash@gmail.com)
 
