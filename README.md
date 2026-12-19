@@ -1,74 +1,64 @@
 <div align="center">
 
-<img src="./assests/banner.svg" width="100%" alt="Akash S Konchigeri — Full-stack and backend engineering, open to internships" />
+<img src="./assets/profile-cover.svg" width="100%" alt="Akash S Konchigeri — full-stack and backend engineering, open to internships" />
 
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Information+Science+%26+Engineering+student;Building+reliable+APIs+and+full-stack+apps;Java+%2B+Spring+Boot+%2B+TypeScript+%2B+Python;Open+to+software+engineering+internships)](https://github.com/Konchigeriakash)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/konchigeriakash)
-[![Email](https://img.shields.io/badge/Email-Reach%20out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konchigeriakash@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Konchigeriakash?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-161d25?style=flat-square&logo=linkedin&logoColor=C7FA80)](https://www.linkedin.com/in/konchigeriakash)
+[![Email](https://img.shields.io/badge/Email-CONTACT-161d25?style=flat-square&logo=gmail&logoColor=C7FA80)](mailto:konchigeriakash@gmail.com)
+[![Repositories](https://img.shields.io/badge/GitHub-REPOSITORIES-161d25?style=flat-square&logo=github&logoColor=C7FA80)](https://github.com/Konchigeriakash?tab=repositories)
 
 </div>
 
-## 👋 About me
+I’m an Information Science & Engineering student in India, building full-stack applications, reliable backend services and data-driven prototypes. I’m looking for internships where I can contribute to real engineering work.
 
-I'm an Information Science & Engineering student based in India who enjoys building practical software, from user-facing applications to backend systems and data-driven prototypes. I'm looking for software engineering internships in backend or full-stack development.
-
-My focus is Java, Spring Boot, TypeScript, REST APIs, databases, testing and cloud development.
-
-<img src="./assests/divider.svg" width="100%" alt="" />
-
-## 🚀 Featured projects
+## ◈ Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Konchigeriakash/PSK"><img src="https://raw.githubusercontent.com/Konchigeriakash/PSK/phase-h/psk-portfolio/docs/images/storefront.jpg" alt="PSK cold-pressed oil storefront" width="100%" /></a>
-<h3>PSK · E-commerce storefront</h3>
-<p>Full-stack platform built for a real cold-pressed oil business. Customer checkout, inventory management, role-based admin access and WhatsApp order confirmation.</p>
-<code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code>
-<p><a href="https://psk-three.vercel.app/">Live site</a> · <a href="https://github.com/Konchigeriakash/PSK">Source</a> · <a href="https://github.com/Konchigeriakash/PSK/pull/9">Engineering upgrade</a></p>
+<td width="40%" valign="middle">
+<a href="https://github.com/Konchigeriakash/PSK"><img width="100%" src="https://raw.githubusercontent.com/Konchigeriakash/PSK/phase-h/psk-portfolio/docs/images/storefront.jpg" alt="PSK storefront" /></a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Konchigeriakash/Tandem"><img src="https://raw.githubusercontent.com/Konchigeriakash/Tandem/main/docs/images/board.jpg" alt="Tandem real-time collaborative Kanban board" width="100%" /></a>
-<h3>Tandem · Collaborative Kanban</h3>
-<p>Real-time project management with workspace RBAC, optimistic concurrency, secure session rotation, activity and notifications.</p>
-<code>TypeScript</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code>
-<p><a href="https://github.com/Konchigeriakash/Tandem">Source</a> · <a href="https://github.com/Konchigeriakash/Tandem/blob/main/docs/PERFORMANCE.md">Performance</a> · <a href="https://github.com/Konchigeriakash/Tandem/blob/main/docs/DESIGN_DECISIONS.md">Design</a></p>
+<td valign="top">
+<h3>PSK · Cold-pressed oil storefront</h3>
+<p>A live small-business e-commerce platform with ordering, inventory management, role-based administration and WhatsApp delivery coordination.</p>
+<code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code>
+<p><a href="https://psk-three.vercel.app/"><b>Live site ↗</b></a> · <a href="https://github.com/Konchigeriakash/PSK">Repository</a> · <a href="https://github.com/Konchigeriakash/PSK/pull/9">Engineering upgrade</a></p>
 </td>
 </tr>
 <tr>
-<td colspan="2">
-<a href="https://github.com/Konchigeriakash/Cocytus"><img src="https://raw.githubusercontent.com/Konchigeriakash/Cocytus/main/assets/hero-banner.svg" alt="Cocytus procurement optimization" width="100%" /></a>
+<td width="40%" valign="middle">
+<a href="https://github.com/Konchigeriakash/Tandem"><img width="100%" src="https://raw.githubusercontent.com/Konchigeriakash/Tandem/main/docs/images/board.jpg" alt="Tandem collaborative board" /></a>
+</td>
+<td valign="top">
+<h3>Tandem · Collaborative workspace</h3>
+<p>Real-time Kanban boards with workspace permissions, version-based conflict handling, notifications and concurrent editing.</p>
+<code>TypeScript</code> <code>React</code> <code>MongoDB</code> <code>Socket.IO</code>
+<p><a href="https://github.com/Konchigeriakash/Tandem"><b>Repository ↗</b></a> · <a href="https://github.com/Konchigeriakash/Tandem/blob/main/docs/DESIGN_DECISIONS.md">Architecture</a> · <a href="https://github.com/Konchigeriakash/Tandem/blob/main/docs/PERFORMANCE.md">Benchmark</a></p>
+</td>
+</tr>
+<tr>
+<td width="40%" valign="middle">
+<a href="https://github.com/Konchigeriakash/Cocytus"><img width="100%" src="https://raw.githubusercontent.com/Konchigeriakash/Cocytus/main/assets/hero-banner.svg" alt="Cocytus clinical procurement optimization" /></a>
+</td>
+<td valign="top">
 <h3>Cocytus · Clinical supply optimization</h3>
-<p>Python prototype for expiry-aware inventory forecasting, constrained vendor allocation using mixed-integer optimization, and human approval of simulated purchase orders.</p>
-<code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Optimization</code>
-<p><a href="https://github.com/Konchigeriakash/Cocytus">Source</a> · <a href="https://github.com/Konchigeriakash/Cocytus/tree/main/walkthrough">Walkthrough</a></p>
+<p>Procurement prototype combining expiry-aware forecasting, constrained vendor allocation and human approval of simulated purchase orders.</p>
+<code>Python</code> <code>FastAPI</code> <code>SQL</code> <code>Optimization</code>
+<p><a href="https://github.com/Konchigeriakash/Cocytus"><b>Repository ↗</b></a> · <a href="https://github.com/Konchigeriakash/Cocytus/tree/main/walkthrough">Walkthrough</a></p>
 </td>
 </tr>
 </table>
 
-## 🧰 Tech stack
+## ◈ Tools I work with
 
 <div align="center">
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=java,ts,js,py,react,spring,express,fastapi&amp;perline=8&amp;theme=dark" alt="Java, TypeScript, JavaScript, Python, React, Spring Boot, Express and FastAPI" />
 
-<img src="https://skillicons.dev/icons?i=java,ts,js,py&amp;theme=dark" alt="Java, TypeScript, JavaScript and Python" />
-
-**Frontend & backend**
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,spring,express,fastapi&amp;theme=dark" alt="React, Vite, Tailwind CSS, Spring Boot, Express and FastAPI" />
-
-**Data & tooling**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,docker,git,githubactions,postman,maven&amp;theme=dark" alt="PostgreSQL, MongoDB, SQLite, Docker, Git, GitHub Actions, Postman and Maven" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,tailwind,docker,git,githubactions,postman&amp;perline=8&amp;theme=dark" alt="PostgreSQL, MongoDB, SQLite, Tailwind CSS, Docker, Git, GitHub Actions and Postman" />
 
 </div>
 
-<img src="./assests/divider.svg" width="100%" alt="" />
-
-## 📈 GitHub activity
+## ◈ Contributions in motion
 
 <div align="center">
 
@@ -78,24 +68,20 @@ My focus is Java, Spring Boot, TypeScript, REST APIs, databases, testing and clo
   <img src="https://raw.githubusercontent.com/Konchigeriakash/Konchigeriakash/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
 </picture>
 
-<img src="https://streak-stats.demolab.com?user=Konchigeriakash&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" width="70%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Konchigeriakash&amp;theme=react-dark&amp;bg_color=0d1117&amp;color=38bdf8&amp;line=0ea5e9&amp;point=67e8f9&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Konchigeriakash&amp;bg_color=10151d&amp;color=c7fa80&amp;line=c7fa80&amp;point=73e3cc&amp;area=true&amp;area_color=73e3cc&amp;hide_border=true&amp;custom_title=Contribution%20activity" alt="Contribution activity over time" />
 
 </div>
 
-## 🎯 Currently learning
+## ◈ Currently learning
 
-- Spring Boot architecture, security and database design.
-- Testing, containerized development and continuous integration.
-- Cloud infrastructure and system design fundamentals.
+- Java and Spring Boot internals, secure API design and database fundamentals.
+- Automated testing, deployment workflows and cloud infrastructure.
+- System design through practical full-stack projects.
 
 <div align="center">
 
-<img src="./assests/divider.svg" width="100%" alt="" />
+**Interested in backend, full-stack and software engineering internships.**
 
-**Open to internships and technical collaborations.**
-
-[Let's connect on LinkedIn](https://www.linkedin.com/in/konchigeriakash) · [Send me an email](mailto:konchigeriakash@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/konchigeriakash) · [Email](mailto:konchigeriakash@gmail.com)
 
 </div>
